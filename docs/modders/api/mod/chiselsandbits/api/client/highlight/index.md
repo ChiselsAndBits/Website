@@ -19,8 +19,8 @@ package mod.chiselsandbits.api.client.highlight;
     <tr><th>Class</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><a href="IItemBasedHighlightRenderer" title="IItemBasedHighlightRenderer">IItemBasedHighlightRenderer</a></td><td>Indicates a renderer that is used to render custom highlights for items.</td></tr>
   <tr><td><a href="IItemBasedHighlightRendererRegistry" title="IItemBasedHighlightRendererRegistry">IItemBasedHighlightRendererRegistry</a></td><td>Registry for item based highlight renderers.</td></tr>
+  <tr><td><a href="IItemBasedHighlightRenderer" title="IItemBasedHighlightRenderer">IItemBasedHighlightRenderer</a></td><td>Indicates a renderer that is used to render custom highlights for items.</td></tr>
   </tbody>
 </table>
 == Interfaces
@@ -29,8 +29,8 @@ package mod.chiselsandbits.api.client.highlight;
     <tr><th>Class</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><a href="IItemBasedHighlightRenderer" title="IItemBasedHighlightRenderer">IItemBasedHighlightRenderer</a></td><td>Indicates a renderer that is used to render custom highlights for items.</td></tr>
   <tr><td><a href="IItemBasedHighlightRendererRegistry" title="IItemBasedHighlightRendererRegistry">IItemBasedHighlightRendererRegistry</a></td><td>Registry for item based highlight renderers.</td></tr>
+  <tr><td><a href="IItemBasedHighlightRenderer" title="IItemBasedHighlightRenderer">IItemBasedHighlightRenderer</a></td><td>Indicates a renderer that is used to render custom highlights for items.</td></tr>
   </tbody>
 </table>
 == Classes

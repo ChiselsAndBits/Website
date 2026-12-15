@@ -27,6 +27,7 @@ Field Summary
     <tr><th>Modifier and Type</th><th>Field</th><th>Description</th></tr>
   </thead>
   <tbody>
+  <tr><td><code>static final com.mojang.serialization.Codec<wbr>&lt;net.minecraft.world.level.block.state.BlockState&gt;</code></td><td><code><a href="#CODEC" class="member-name-link">CODEC</a></code></td><td><div class="block">Writes the current Minecraft format and also reads the pre-26.3 Name/Properties format.</div><br></td></tr>
   <tr><td><code>static com.mojang.serialization.Codec<wbr>&lt;net.minecraft.world.level.block.state.BlockState&gt;</code></td><td><code><a href="#LEGACY_BLOCK_STATE_CODEC" class="member-name-link">LEGACY_BLOCK_STATE_CODEC</a></code></td><td><div class="block">A <code>Codec</code> that parses <code>BlockState</code> values from their serialized form; serialization is unsupported and always throws.</div><br></td></tr>
   </tbody>
 </table>
@@ -87,6 +88,19 @@ Method Summary
 
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: info Field Details  
+<section id="CODEC">
+
+:::tabs
+== CODEC
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type">com.mojang.serialization.Codec&lt;net.minecraft.world.level.block.state.BlockState&gt;</span>&nbsp;<span class="element-name">CODEC</span></div>
+Writes the current Minecraft format and also reads the pre-26.3 Name/Properties format.
+</div>
+:::
+
+
+</section>
+
 <section id="LEGACY_BLOCK_STATE_CODEC">
 
 :::tabs

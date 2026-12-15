@@ -39,8 +39,9 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
+  <tr><td><code><a href="inventory/bit/IAdaptingBitInventoryManager.html" title="interface in mod.chiselsandbits.api.inventory.bit">IAdaptingBitInventoryManager</a></code></td><td><code><a href="#adaptingBitInventoryManager()" class="member-name-link">adaptingBitInventoryManager</a>()</code></td><td><div class="block">Returns the manager that adapts ordinary inventories to bit inventories.</div><br></td></tr>
+  <tr><td><code><a href="chiseling/eligibility/IEligibilityOptions.html" title="interface in mod.chiselsandbits.api.chiseling.eligibility">IEligibilityOptions</a></code></td><td><code><a href="#eligibilityOptions()" class="member-name-link">eligibilityOptions</a>()</code></td><td><div class="block">Returns the options used to determine whether blocks may be chiseled.</div><br></td></tr>
   <tr><td><code><a href="multistate/accessor/IAccessorFactory.html" title="interface in mod.chiselsandbits.api.multistate.accessor">IAccessorFactory</a></code></td><td><code><a href="#getAccessorFactory()" class="member-name-link">getAccessorFactory</a>()</code></td><td><div class="block">Gives access to the factory that can produce different accessors.</div><br></td></tr>
-  <tr><td><code><a href="inventory/bit/IAdaptingBitInventoryManager.html" title="interface in mod.chiselsandbits.api.inventory.bit">IAdaptingBitInventoryManager</a></code></td><td><code><a href="#getAdaptingBitInventoryManager()" class="member-name-link">getAdaptingBitInventoryManager</a>()</code></td><td><div class="block">Returns the manager that adapts ordinary inventories to bit inventories.</div><br></td></tr>
   <tr><td><code><a href="inventory/management/IBitInventoryManager.html" title="interface in mod.chiselsandbits.api.inventory.management">IBitInventoryManager</a></code></td><td><code><a href="#getBitInventoryManager()" class="member-name-link">getBitInventoryManager</a>()</code></td><td><div class="block">Gives access to the bits inventory manager, which allows the conversion of normal inventory systems to bit inventories.</div><br></td></tr>
   <tr><td><code><a href="item/bit/IBitItemManager.html" title="interface in mod.chiselsandbits.api.item.bit">IBitItemManager</a></code></td><td><code><a href="#getBitItemManager()" class="member-name-link">getBitItemManager</a>()</code></td><td><div class="block">The bit item manager.</div><br></td></tr>
   <tr><td><code>net.minecraft.tags.TagKey<wbr>&lt;net.minecraft.world.level.block.Block&gt;</code></td><td><code><a href="#getBlockedTag()" class="member-name-link">getBlockedTag</a>()</code></td><td><div class="block">Returns the tag used in the eligibility system to block compatibility.</div><br></td></tr>
@@ -58,10 +59,10 @@ Method Summary
   <tr><td><code><a href="glueing/operation/IGlueingOperation.html" title="interface in mod.chiselsandbits.api.glueing.operation">IGlueingOperation</a></code></td><td><code><a href="#getDefaultGlueingOperation()" class="member-name-link">getDefaultGlueingOperation</a>()</code></td><td><div class="block">Returns the default glueing operation used when no operation is selected.</div><br></td></tr>
   <tr><td><code><a href="modification/operation/IModificationOperation.html" title="interface in mod.chiselsandbits.api.modification.operation">IModificationOperation</a></code></td><td><code><a href="#getDefaultModificationOperation()" class="member-name-link">getDefaultModificationOperation</a>()</code></td><td><div class="block">The default mode for performing modification operations if no other is supplied.</div><br></td></tr>
   <tr><td><code><a href="chiseling/eligibility/IEligibilityManager.html" title="interface in mod.chiselsandbits.api.chiseling.eligibility">IEligibilityManager</a></code></td><td><code><a href="#getEligibilityManager()" class="member-name-link">getEligibilityManager</a>()</code></td><td><div class="block">Manager which deals with chiseling eligibility.</div><br></td></tr>
-  <tr><td><code><a href="chiseling/eligibility/IEligibilityOptions.html" title="interface in mod.chiselsandbits.api.chiseling.eligibility">IEligibilityOptions</a></code></td><td><code><a href="#getEligibilityOptions()" class="member-name-link">getEligibilityOptions</a>()</code></td><td><div class="block">Returns the options used to determine whether blocks may be chiseled.</div><br></td></tr>
   <tr><td><code>net.minecraft.tags.TagKey<wbr>&lt;net.minecraft.world.level.block.Block&gt;</code></td><td><code><a href="#getForcedTag()" class="member-name-link">getForcedTag</a>()</code></td><td><div class="block">Returns the tag used in the eligibility system to force compatibility.</div><br></td></tr>
   <tr><td><code><a href="client/icon/IIconManager.html" title="interface in mod.chiselsandbits.api.client.icon">IIconManager</a></code></td><td><code><a href="#getIconManager()" class="member-name-link">getIconManager</a>()</code></td><td><div class="block">Returns the manager that provides UI atlas sprites.</div><br></td></tr>
   <tr><td><code>static <a href="IChiselsAndBitsAPI.html" title="interface in mod.chiselsandbits.api">IChiselsAndBitsAPI</a></code></td><td><code><a href="#getInstance()" class="member-name-link">getInstance</a>()</code></td><td><div class="block">Gives access to the api instance.</div><br></td></tr>
+  <tr><td><code><a href="client/highlight/IItemBasedHighlightRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.highlight">IItemBasedHighlightRendererRegistry</a></code></td><td><code><a href="#getItemBasedHighlightRendererRegistry()" class="member-name-link">getItemBasedHighlightRendererRegistry</a>()</code></td><td><div class="block">Returns the registry for item based highlight renderers.</div><br></td></tr>
   <tr><td><code><a href="launch/ILaunchPropertyManager.html" title="interface in mod.chiselsandbits.api.launch">ILaunchPropertyManager</a></code></td><td><code><a href="#getLaunchPropertyManager()" class="member-name-link">getLaunchPropertyManager</a>()</code></td><td><div class="block">Returns the manager for launch-time properties.</div><br></td></tr>
   <tr><td><code><a href="chiseling/ILocalChiselingContextCache.html" title="interface in mod.chiselsandbits.api.chiseling">ILocalChiselingContextCache</a></code></td><td><code><a href="#getLocalChiselingContextCache()" class="member-name-link">getLocalChiselingContextCache</a>()</code></td><td><div class="block">This method gives access to the client side local chiseling context cache.</div><br></td></tr>
   <tr><td><code><a href="measuring/IMeasuringManager.html" title="interface in mod.chiselsandbits.api.measuring">IMeasuringManager</a></code></td><td><code><a href="#getMeasuringManager()" class="member-name-link">getMeasuringManager</a>()</code></td><td><div class="block">The measuring manager.</div><br></td></tr>
@@ -70,7 +71,6 @@ Method Summary
   <tr><td><code><a href="notifications/INotificationManager.html" title="interface in mod.chiselsandbits.api.notifications">INotificationManager</a></code></td><td><code><a href="#getNotificationManager()" class="member-name-link">getNotificationManager</a>()</code></td><td><div class="block">Handles showing notifications to the player.</div><br></td></tr>
   <tr><td><code><a href="client/sharing/IPatternSharingManager.html" title="interface in mod.chiselsandbits.api.client.sharing">IPatternSharingManager</a></code></td><td><code><a href="#getPatternSharingManager()" class="member-name-link">getPatternSharingManager</a>()</code></td><td><div class="block">The pattern sharing manager.</div><br></td></tr>
   <tr><td><code><a href="permissions/IPermissionHandler.html" title="interface in mod.chiselsandbits.api.permissions">IPermissionHandler</a></code></td><td><code><a href="#getPermissionHandler()" class="member-name-link">getPermissionHandler</a>()</code></td><td><div class="block">Returns the permission handler which is used to check if a particular area<br>is chiselable or not.</div><br></td></tr>
-  <tr><td><code><a href="plugin/IPluginDiscoverer.html" title="interface in mod.chiselsandbits.api.plugin">IPluginDiscoverer</a></code></td><td><code><a href="#getPluginDiscoverer()" class="member-name-link">getPluginDiscoverer</a>()</code></td><td><div class="block">Returns the service that discovers platform plugins.</div><br></td></tr>
   <tr><td><code><a href="plugin/IPluginManager.html" title="interface in mod.chiselsandbits.api.plugin">IPluginManager</a></code></td><td><code><a href="#getPluginManager()" class="member-name-link">getPluginManager</a>()</code></td><td><div class="block">Gives access to the plugin manager that is used to process chisels and bits plugins.</div><br></td></tr>
   <tr><td><code><a href="profiling/IProfilingManager.html" title="interface in mod.chiselsandbits.api.profiling">IProfilingManager</a></code></td><td><code><a href="#getProfilingManager()" class="member-name-link">getProfilingManager</a>()</code></td><td><div class="block">The profiling manager, allows for the profiling of operations related Chisels and Bits.</div><br></td></tr>
   <tr><td><code><a href="registries/IRegistryManager.html" title="interface in mod.chiselsandbits.api.registries">IRegistryManager</a></code></td><td><code><a href="#getRegistryManager()" class="member-name-link">getRegistryManager</a>()</code></td><td><div class="block">Gives access to all registries which are used by chisels and bits.</div><br></td></tr>
@@ -79,6 +79,7 @@ Method Summary
   <tr><td><code>default <a href="multistate/StateEntrySize.html" title="enum class in mod.chiselsandbits.api.multistate">StateEntrySize</a></code></td><td><code><a href="#getStateEntrySize()" class="member-name-link">getStateEntrySize</a>()</code></td><td><div class="block">Represents the size of the bits in the current instance.</div><br></td></tr>
   <tr><td><code><a href="variant/state/IStateVariantManager.html" title="interface in mod.chiselsandbits.api.variant.state">IStateVariantManager</a></code></td><td><code><a href="#getStateVariantManager()" class="member-name-link">getStateVariantManager</a>()</code></td><td><div class="block">Returns the manager that registers and applies state variants.</div><br></td></tr>
   <tr><td><code><a href="voxelshape/IVoxelShapeManager.html" title="interface in mod.chiselsandbits.api.voxelshape">IVoxelShapeManager</a></code></td><td><code><a href="#getVoxelShapeManager()" class="member-name-link">getVoxelShapeManager</a>()</code></td><td><div class="block">Manager which deals with calculating, and optionally caching, the voxel shapes, which<br>can be constructed from a given area.</div><br></td></tr>
+  <tr><td><code><a href="plugin/IPluginDiscoverer.html" title="interface in mod.chiselsandbits.api.plugin">IPluginDiscoverer</a></code></td><td><code><a href="#pluginDiscoverer()" class="member-name-link">pluginDiscoverer</a>()</code></td><td><div class="block">Returns the service that discovers platform plugins.</div><br></td></tr>
   </tbody>
 </table>
 == Static Methods
@@ -96,8 +97,9 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
+  <tr><td><code><a href="inventory/bit/IAdaptingBitInventoryManager.html" title="interface in mod.chiselsandbits.api.inventory.bit">IAdaptingBitInventoryManager</a></code></td><td><code><a href="#adaptingBitInventoryManager()" class="member-name-link">adaptingBitInventoryManager</a>()</code></td><td><div class="block">Returns the manager that adapts ordinary inventories to bit inventories.</div><br></td></tr>
+  <tr><td><code><a href="chiseling/eligibility/IEligibilityOptions.html" title="interface in mod.chiselsandbits.api.chiseling.eligibility">IEligibilityOptions</a></code></td><td><code><a href="#eligibilityOptions()" class="member-name-link">eligibilityOptions</a>()</code></td><td><div class="block">Returns the options used to determine whether blocks may be chiseled.</div><br></td></tr>
   <tr><td><code><a href="multistate/accessor/IAccessorFactory.html" title="interface in mod.chiselsandbits.api.multistate.accessor">IAccessorFactory</a></code></td><td><code><a href="#getAccessorFactory()" class="member-name-link">getAccessorFactory</a>()</code></td><td><div class="block">Gives access to the factory that can produce different accessors.</div><br></td></tr>
-  <tr><td><code><a href="inventory/bit/IAdaptingBitInventoryManager.html" title="interface in mod.chiselsandbits.api.inventory.bit">IAdaptingBitInventoryManager</a></code></td><td><code><a href="#getAdaptingBitInventoryManager()" class="member-name-link">getAdaptingBitInventoryManager</a>()</code></td><td><div class="block">Returns the manager that adapts ordinary inventories to bit inventories.</div><br></td></tr>
   <tr><td><code><a href="inventory/management/IBitInventoryManager.html" title="interface in mod.chiselsandbits.api.inventory.management">IBitInventoryManager</a></code></td><td><code><a href="#getBitInventoryManager()" class="member-name-link">getBitInventoryManager</a>()</code></td><td><div class="block">Gives access to the bits inventory manager, which allows the conversion of normal inventory systems to bit inventories.</div><br></td></tr>
   <tr><td><code><a href="item/bit/IBitItemManager.html" title="interface in mod.chiselsandbits.api.item.bit">IBitItemManager</a></code></td><td><code><a href="#getBitItemManager()" class="member-name-link">getBitItemManager</a>()</code></td><td><div class="block">The bit item manager.</div><br></td></tr>
   <tr><td><code>net.minecraft.tags.TagKey<wbr>&lt;net.minecraft.world.level.block.Block&gt;</code></td><td><code><a href="#getBlockedTag()" class="member-name-link">getBlockedTag</a>()</code></td><td><div class="block">Returns the tag used in the eligibility system to block compatibility.</div><br></td></tr>
@@ -115,9 +117,9 @@ Method Summary
   <tr><td><code><a href="glueing/operation/IGlueingOperation.html" title="interface in mod.chiselsandbits.api.glueing.operation">IGlueingOperation</a></code></td><td><code><a href="#getDefaultGlueingOperation()" class="member-name-link">getDefaultGlueingOperation</a>()</code></td><td><div class="block">Returns the default glueing operation used when no operation is selected.</div><br></td></tr>
   <tr><td><code><a href="modification/operation/IModificationOperation.html" title="interface in mod.chiselsandbits.api.modification.operation">IModificationOperation</a></code></td><td><code><a href="#getDefaultModificationOperation()" class="member-name-link">getDefaultModificationOperation</a>()</code></td><td><div class="block">The default mode for performing modification operations if no other is supplied.</div><br></td></tr>
   <tr><td><code><a href="chiseling/eligibility/IEligibilityManager.html" title="interface in mod.chiselsandbits.api.chiseling.eligibility">IEligibilityManager</a></code></td><td><code><a href="#getEligibilityManager()" class="member-name-link">getEligibilityManager</a>()</code></td><td><div class="block">Manager which deals with chiseling eligibility.</div><br></td></tr>
-  <tr><td><code><a href="chiseling/eligibility/IEligibilityOptions.html" title="interface in mod.chiselsandbits.api.chiseling.eligibility">IEligibilityOptions</a></code></td><td><code><a href="#getEligibilityOptions()" class="member-name-link">getEligibilityOptions</a>()</code></td><td><div class="block">Returns the options used to determine whether blocks may be chiseled.</div><br></td></tr>
   <tr><td><code>net.minecraft.tags.TagKey<wbr>&lt;net.minecraft.world.level.block.Block&gt;</code></td><td><code><a href="#getForcedTag()" class="member-name-link">getForcedTag</a>()</code></td><td><div class="block">Returns the tag used in the eligibility system to force compatibility.</div><br></td></tr>
   <tr><td><code><a href="client/icon/IIconManager.html" title="interface in mod.chiselsandbits.api.client.icon">IIconManager</a></code></td><td><code><a href="#getIconManager()" class="member-name-link">getIconManager</a>()</code></td><td><div class="block">Returns the manager that provides UI atlas sprites.</div><br></td></tr>
+  <tr><td><code><a href="client/highlight/IItemBasedHighlightRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.highlight">IItemBasedHighlightRendererRegistry</a></code></td><td><code><a href="#getItemBasedHighlightRendererRegistry()" class="member-name-link">getItemBasedHighlightRendererRegistry</a>()</code></td><td><div class="block">Returns the registry for item based highlight renderers.</div><br></td></tr>
   <tr><td><code><a href="launch/ILaunchPropertyManager.html" title="interface in mod.chiselsandbits.api.launch">ILaunchPropertyManager</a></code></td><td><code><a href="#getLaunchPropertyManager()" class="member-name-link">getLaunchPropertyManager</a>()</code></td><td><div class="block">Returns the manager for launch-time properties.</div><br></td></tr>
   <tr><td><code><a href="chiseling/ILocalChiselingContextCache.html" title="interface in mod.chiselsandbits.api.chiseling">ILocalChiselingContextCache</a></code></td><td><code><a href="#getLocalChiselingContextCache()" class="member-name-link">getLocalChiselingContextCache</a>()</code></td><td><div class="block">This method gives access to the client side local chiseling context cache.</div><br></td></tr>
   <tr><td><code><a href="measuring/IMeasuringManager.html" title="interface in mod.chiselsandbits.api.measuring">IMeasuringManager</a></code></td><td><code><a href="#getMeasuringManager()" class="member-name-link">getMeasuringManager</a>()</code></td><td><div class="block">The measuring manager.</div><br></td></tr>
@@ -126,7 +128,6 @@ Method Summary
   <tr><td><code><a href="notifications/INotificationManager.html" title="interface in mod.chiselsandbits.api.notifications">INotificationManager</a></code></td><td><code><a href="#getNotificationManager()" class="member-name-link">getNotificationManager</a>()</code></td><td><div class="block">Handles showing notifications to the player.</div><br></td></tr>
   <tr><td><code><a href="client/sharing/IPatternSharingManager.html" title="interface in mod.chiselsandbits.api.client.sharing">IPatternSharingManager</a></code></td><td><code><a href="#getPatternSharingManager()" class="member-name-link">getPatternSharingManager</a>()</code></td><td><div class="block">The pattern sharing manager.</div><br></td></tr>
   <tr><td><code><a href="permissions/IPermissionHandler.html" title="interface in mod.chiselsandbits.api.permissions">IPermissionHandler</a></code></td><td><code><a href="#getPermissionHandler()" class="member-name-link">getPermissionHandler</a>()</code></td><td><div class="block">Returns the permission handler which is used to check if a particular area<br>is chiselable or not.</div><br></td></tr>
-  <tr><td><code><a href="plugin/IPluginDiscoverer.html" title="interface in mod.chiselsandbits.api.plugin">IPluginDiscoverer</a></code></td><td><code><a href="#getPluginDiscoverer()" class="member-name-link">getPluginDiscoverer</a>()</code></td><td><div class="block">Returns the service that discovers platform plugins.</div><br></td></tr>
   <tr><td><code><a href="plugin/IPluginManager.html" title="interface in mod.chiselsandbits.api.plugin">IPluginManager</a></code></td><td><code><a href="#getPluginManager()" class="member-name-link">getPluginManager</a>()</code></td><td><div class="block">Gives access to the plugin manager that is used to process chisels and bits plugins.</div><br></td></tr>
   <tr><td><code><a href="profiling/IProfilingManager.html" title="interface in mod.chiselsandbits.api.profiling">IProfilingManager</a></code></td><td><code><a href="#getProfilingManager()" class="member-name-link">getProfilingManager</a>()</code></td><td><div class="block">The profiling manager, allows for the profiling of operations related Chisels and Bits.</div><br></td></tr>
   <tr><td><code><a href="registries/IRegistryManager.html" title="interface in mod.chiselsandbits.api.registries">IRegistryManager</a></code></td><td><code><a href="#getRegistryManager()" class="member-name-link">getRegistryManager</a>()</code></td><td><div class="block">Gives access to all registries which are used by chisels and bits.</div><br></td></tr>
@@ -135,6 +136,7 @@ Method Summary
   <tr><td><code>default <a href="multistate/StateEntrySize.html" title="enum class in mod.chiselsandbits.api.multistate">StateEntrySize</a></code></td><td><code><a href="#getStateEntrySize()" class="member-name-link">getStateEntrySize</a>()</code></td><td><div class="block">Represents the size of the bits in the current instance.</div><br></td></tr>
   <tr><td><code><a href="variant/state/IStateVariantManager.html" title="interface in mod.chiselsandbits.api.variant.state">IStateVariantManager</a></code></td><td><code><a href="#getStateVariantManager()" class="member-name-link">getStateVariantManager</a>()</code></td><td><div class="block">Returns the manager that registers and applies state variants.</div><br></td></tr>
   <tr><td><code><a href="voxelshape/IVoxelShapeManager.html" title="interface in mod.chiselsandbits.api.voxelshape">IVoxelShapeManager</a></code></td><td><code><a href="#getVoxelShapeManager()" class="member-name-link">getVoxelShapeManager</a>()</code></td><td><div class="block">Manager which deals with calculating, and optionally caching, the voxel shapes, which<br>can be constructed from a given area.</div><br></td></tr>
+  <tr><td><code><a href="plugin/IPluginDiscoverer.html" title="interface in mod.chiselsandbits.api.plugin">IPluginDiscoverer</a></code></td><td><code><a href="#pluginDiscoverer()" class="member-name-link">pluginDiscoverer</a>()</code></td><td><div class="block">Returns the service that discovers platform plugins.</div><br></td></tr>
   </tbody>
 </table>
 == Abstract Methods
@@ -143,8 +145,9 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
+  <tr><td><code><a href="inventory/bit/IAdaptingBitInventoryManager.html" title="interface in mod.chiselsandbits.api.inventory.bit">IAdaptingBitInventoryManager</a></code></td><td><code><a href="#adaptingBitInventoryManager()" class="member-name-link">adaptingBitInventoryManager</a>()</code></td><td><div class="block">Returns the manager that adapts ordinary inventories to bit inventories.</div><br></td></tr>
+  <tr><td><code><a href="chiseling/eligibility/IEligibilityOptions.html" title="interface in mod.chiselsandbits.api.chiseling.eligibility">IEligibilityOptions</a></code></td><td><code><a href="#eligibilityOptions()" class="member-name-link">eligibilityOptions</a>()</code></td><td><div class="block">Returns the options used to determine whether blocks may be chiseled.</div><br></td></tr>
   <tr><td><code><a href="multistate/accessor/IAccessorFactory.html" title="interface in mod.chiselsandbits.api.multistate.accessor">IAccessorFactory</a></code></td><td><code><a href="#getAccessorFactory()" class="member-name-link">getAccessorFactory</a>()</code></td><td><div class="block">Gives access to the factory that can produce different accessors.</div><br></td></tr>
-  <tr><td><code><a href="inventory/bit/IAdaptingBitInventoryManager.html" title="interface in mod.chiselsandbits.api.inventory.bit">IAdaptingBitInventoryManager</a></code></td><td><code><a href="#getAdaptingBitInventoryManager()" class="member-name-link">getAdaptingBitInventoryManager</a>()</code></td><td><div class="block">Returns the manager that adapts ordinary inventories to bit inventories.</div><br></td></tr>
   <tr><td><code><a href="inventory/management/IBitInventoryManager.html" title="interface in mod.chiselsandbits.api.inventory.management">IBitInventoryManager</a></code></td><td><code><a href="#getBitInventoryManager()" class="member-name-link">getBitInventoryManager</a>()</code></td><td><div class="block">Gives access to the bits inventory manager, which allows the conversion of normal inventory systems to bit inventories.</div><br></td></tr>
   <tr><td><code><a href="item/bit/IBitItemManager.html" title="interface in mod.chiselsandbits.api.item.bit">IBitItemManager</a></code></td><td><code><a href="#getBitItemManager()" class="member-name-link">getBitItemManager</a>()</code></td><td><div class="block">The bit item manager.</div><br></td></tr>
   <tr><td><code>net.minecraft.tags.TagKey<wbr>&lt;net.minecraft.world.level.block.Block&gt;</code></td><td><code><a href="#getBlockedTag()" class="member-name-link">getBlockedTag</a>()</code></td><td><div class="block">Returns the tag used in the eligibility system to block compatibility.</div><br></td></tr>
@@ -162,9 +165,9 @@ Method Summary
   <tr><td><code><a href="glueing/operation/IGlueingOperation.html" title="interface in mod.chiselsandbits.api.glueing.operation">IGlueingOperation</a></code></td><td><code><a href="#getDefaultGlueingOperation()" class="member-name-link">getDefaultGlueingOperation</a>()</code></td><td><div class="block">Returns the default glueing operation used when no operation is selected.</div><br></td></tr>
   <tr><td><code><a href="modification/operation/IModificationOperation.html" title="interface in mod.chiselsandbits.api.modification.operation">IModificationOperation</a></code></td><td><code><a href="#getDefaultModificationOperation()" class="member-name-link">getDefaultModificationOperation</a>()</code></td><td><div class="block">The default mode for performing modification operations if no other is supplied.</div><br></td></tr>
   <tr><td><code><a href="chiseling/eligibility/IEligibilityManager.html" title="interface in mod.chiselsandbits.api.chiseling.eligibility">IEligibilityManager</a></code></td><td><code><a href="#getEligibilityManager()" class="member-name-link">getEligibilityManager</a>()</code></td><td><div class="block">Manager which deals with chiseling eligibility.</div><br></td></tr>
-  <tr><td><code><a href="chiseling/eligibility/IEligibilityOptions.html" title="interface in mod.chiselsandbits.api.chiseling.eligibility">IEligibilityOptions</a></code></td><td><code><a href="#getEligibilityOptions()" class="member-name-link">getEligibilityOptions</a>()</code></td><td><div class="block">Returns the options used to determine whether blocks may be chiseled.</div><br></td></tr>
   <tr><td><code>net.minecraft.tags.TagKey<wbr>&lt;net.minecraft.world.level.block.Block&gt;</code></td><td><code><a href="#getForcedTag()" class="member-name-link">getForcedTag</a>()</code></td><td><div class="block">Returns the tag used in the eligibility system to force compatibility.</div><br></td></tr>
   <tr><td><code><a href="client/icon/IIconManager.html" title="interface in mod.chiselsandbits.api.client.icon">IIconManager</a></code></td><td><code><a href="#getIconManager()" class="member-name-link">getIconManager</a>()</code></td><td><div class="block">Returns the manager that provides UI atlas sprites.</div><br></td></tr>
+  <tr><td><code><a href="client/highlight/IItemBasedHighlightRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.highlight">IItemBasedHighlightRendererRegistry</a></code></td><td><code><a href="#getItemBasedHighlightRendererRegistry()" class="member-name-link">getItemBasedHighlightRendererRegistry</a>()</code></td><td><div class="block">Returns the registry for item based highlight renderers.</div><br></td></tr>
   <tr><td><code><a href="launch/ILaunchPropertyManager.html" title="interface in mod.chiselsandbits.api.launch">ILaunchPropertyManager</a></code></td><td><code><a href="#getLaunchPropertyManager()" class="member-name-link">getLaunchPropertyManager</a>()</code></td><td><div class="block">Returns the manager for launch-time properties.</div><br></td></tr>
   <tr><td><code><a href="chiseling/ILocalChiselingContextCache.html" title="interface in mod.chiselsandbits.api.chiseling">ILocalChiselingContextCache</a></code></td><td><code><a href="#getLocalChiselingContextCache()" class="member-name-link">getLocalChiselingContextCache</a>()</code></td><td><div class="block">This method gives access to the client side local chiseling context cache.</div><br></td></tr>
   <tr><td><code><a href="measuring/IMeasuringManager.html" title="interface in mod.chiselsandbits.api.measuring">IMeasuringManager</a></code></td><td><code><a href="#getMeasuringManager()" class="member-name-link">getMeasuringManager</a>()</code></td><td><div class="block">The measuring manager.</div><br></td></tr>
@@ -173,7 +176,6 @@ Method Summary
   <tr><td><code><a href="notifications/INotificationManager.html" title="interface in mod.chiselsandbits.api.notifications">INotificationManager</a></code></td><td><code><a href="#getNotificationManager()" class="member-name-link">getNotificationManager</a>()</code></td><td><div class="block">Handles showing notifications to the player.</div><br></td></tr>
   <tr><td><code><a href="client/sharing/IPatternSharingManager.html" title="interface in mod.chiselsandbits.api.client.sharing">IPatternSharingManager</a></code></td><td><code><a href="#getPatternSharingManager()" class="member-name-link">getPatternSharingManager</a>()</code></td><td><div class="block">The pattern sharing manager.</div><br></td></tr>
   <tr><td><code><a href="permissions/IPermissionHandler.html" title="interface in mod.chiselsandbits.api.permissions">IPermissionHandler</a></code></td><td><code><a href="#getPermissionHandler()" class="member-name-link">getPermissionHandler</a>()</code></td><td><div class="block">Returns the permission handler which is used to check if a particular area<br>is chiselable or not.</div><br></td></tr>
-  <tr><td><code><a href="plugin/IPluginDiscoverer.html" title="interface in mod.chiselsandbits.api.plugin">IPluginDiscoverer</a></code></td><td><code><a href="#getPluginDiscoverer()" class="member-name-link">getPluginDiscoverer</a>()</code></td><td><div class="block">Returns the service that discovers platform plugins.</div><br></td></tr>
   <tr><td><code><a href="plugin/IPluginManager.html" title="interface in mod.chiselsandbits.api.plugin">IPluginManager</a></code></td><td><code><a href="#getPluginManager()" class="member-name-link">getPluginManager</a>()</code></td><td><div class="block">Gives access to the plugin manager that is used to process chisels and bits plugins.</div><br></td></tr>
   <tr><td><code><a href="profiling/IProfilingManager.html" title="interface in mod.chiselsandbits.api.profiling">IProfilingManager</a></code></td><td><code><a href="#getProfilingManager()" class="member-name-link">getProfilingManager</a>()</code></td><td><div class="block">The profiling manager, allows for the profiling of operations related Chisels and Bits.</div><br></td></tr>
   <tr><td><code><a href="registries/IRegistryManager.html" title="interface in mod.chiselsandbits.api.registries">IRegistryManager</a></code></td><td><code><a href="#getRegistryManager()" class="member-name-link">getRegistryManager</a>()</code></td><td><div class="block">Gives access to all registries which are used by chisels and bits.</div><br></td></tr>
@@ -181,6 +183,7 @@ Method Summary
   <tr><td><code><a href="multistate/snapshot/ISnapshotFactory.html" title="interface in mod.chiselsandbits.api.multistate.snapshot">ISnapshotFactory</a></code></td><td><code><a href="#getSnapshotFactory()" class="member-name-link">getSnapshotFactory</a>()</code></td><td><div class="block">Returns the factory used to create snapshots of multi-state objects.</div><br></td></tr>
   <tr><td><code><a href="variant/state/IStateVariantManager.html" title="interface in mod.chiselsandbits.api.variant.state">IStateVariantManager</a></code></td><td><code><a href="#getStateVariantManager()" class="member-name-link">getStateVariantManager</a>()</code></td><td><div class="block">Returns the manager that registers and applies state variants.</div><br></td></tr>
   <tr><td><code><a href="voxelshape/IVoxelShapeManager.html" title="interface in mod.chiselsandbits.api.voxelshape">IVoxelShapeManager</a></code></td><td><code><a href="#getVoxelShapeManager()" class="member-name-link">getVoxelShapeManager</a>()</code></td><td><div class="block">Manager which deals with calculating, and optionally caching, the voxel shapes, which<br>can be constructed from a given area.</div><br></td></tr>
+  <tr><td><code><a href="plugin/IPluginDiscoverer.html" title="interface in mod.chiselsandbits.api.plugin">IPluginDiscoverer</a></code></td><td><code><a href="#pluginDiscoverer()" class="member-name-link">pluginDiscoverer</a>()</code></td><td><div class="block">Returns the service that discovers platform plugins.</div><br></td></tr>
   </tbody>
 </table>
 == Default Methods
@@ -798,12 +801,12 @@ Returns the factory used to create snapshots of multi-state objects.
 
 </section>
 
-<section id="getEligibilityOptions()">
+<section id="eligibilityOptions()">
 
 :::tabs
-== getEligibilityOptions
+== eligibilityOptions
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="chiseling/eligibility/IEligibilityOptions.html" title="interface in mod.chiselsandbits.api.chiseling.eligibility">IEligibilityOptions</a></span>&nbsp;<span class="element-name">getEligibilityOptions</span>()</div>
+<div class="member-signature"><span class="return-type"><a href="chiseling/eligibility/IEligibilityOptions.html" title="interface in mod.chiselsandbits.api.chiseling.eligibility">IEligibilityOptions</a></span>&nbsp;<span class="element-name">eligibilityOptions</span>()</div>
 Returns the options used to determine whether blocks may be chiseled.
 <dl class="notes">
 <dt>Returns:</dt>
@@ -815,12 +818,12 @@ Returns the options used to determine whether blocks may be chiseled.
 
 </section>
 
-<section id="getAdaptingBitInventoryManager()">
+<section id="adaptingBitInventoryManager()">
 
 :::tabs
-== getAdaptingBitInventoryManager
+== adaptingBitInventoryManager
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="inventory/bit/IAdaptingBitInventoryManager.html" title="interface in mod.chiselsandbits.api.inventory.bit">IAdaptingBitInventoryManager</a></span>&nbsp;<span class="element-name">getAdaptingBitInventoryManager</span>()</div>
+<div class="member-signature"><span class="return-type"><a href="inventory/bit/IAdaptingBitInventoryManager.html" title="interface in mod.chiselsandbits.api.inventory.bit">IAdaptingBitInventoryManager</a></span>&nbsp;<span class="element-name">adaptingBitInventoryManager</span>()</div>
 Returns the manager that adapts ordinary inventories to bit inventories.
 <dl class="notes">
 <dt>Returns:</dt>
@@ -832,12 +835,12 @@ Returns the manager that adapts ordinary inventories to bit inventories.
 
 </section>
 
-<section id="getPluginDiscoverer()">
+<section id="pluginDiscoverer()">
 
 :::tabs
-== getPluginDiscoverer
+== pluginDiscoverer
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="plugin/IPluginDiscoverer.html" title="interface in mod.chiselsandbits.api.plugin">IPluginDiscoverer</a></span>&nbsp;<span class="element-name">getPluginDiscoverer</span>()</div>
+<div class="member-signature"><span class="return-type"><a href="plugin/IPluginDiscoverer.html" title="interface in mod.chiselsandbits.api.plugin">IPluginDiscoverer</a></span>&nbsp;<span class="element-name">pluginDiscoverer</span>()</div>
 Returns the service that discovers platform plugins.
 <dl class="notes">
 <dt>Returns:</dt>
@@ -890,6 +893,23 @@ Returns the manager for launch-time properties.
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="return-type"><a href="client/icon/IIconManager.html" title="interface in mod.chiselsandbits.api.client.icon">IIconManager</a></span>&nbsp;<span class="element-name">getIconManager</span>()</div>
 Returns the manager that provides UI atlas sprites.
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>the requested value.</dd>
+</dl>
+</div>
+:::
+
+
+</section>
+
+<section id="getItemBasedHighlightRendererRegistry()">
+
+:::tabs
+== getItemBasedHighlightRendererRegistry
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="return-type"><a href="client/highlight/IItemBasedHighlightRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.highlight">IItemBasedHighlightRendererRegistry</a></span>&nbsp;<span class="element-name">getItemBasedHighlightRendererRegistry</span>()</div>
+Returns the registry for item based highlight renderers.
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>the requested value.</dd>

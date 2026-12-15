@@ -54,7 +54,7 @@ Method Summary
 :::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from interface&nbsp;net.minecraft.client.gui.components.events.GuiEventListener
-charTyped, getBorderForArrowNavigation, getCurrentFocusPath, getRectangle, isFocused, isMouseOver, keyPressed, keyReleased, mouseClicked, mouseDragged, mouseMoved, mouseReleased, mouseScrolled, nextFocusPath, preeditUpdated, setFocused, shouldTakeFocusAfterInteraction
+capturesInput, charTyped, getBorderForArrowNavigation, getCurrentFocusPath, getRectangle, isFocused, isMouseOver, keyPressed, keyReleased, mouseClicked, mouseDragged, mouseMoved, mouseReleased, mouseScrolled, nextFocusPath, preeditUpdated, setFocused, shouldTakeFocusAfterInteraction
 :::::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from interface&nbsp;net.minecraft.client.gui.components.Renderable

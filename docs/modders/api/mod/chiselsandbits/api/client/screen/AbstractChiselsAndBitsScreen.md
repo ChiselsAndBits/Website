@@ -116,7 +116,7 @@ Method Summary
 :::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from class&nbsp;net.minecraft.client.gui.screens.Screen
-added, afterKeyboardAction, afterMouseAction, afterMouseMove, canInterruptWithAnotherScreen, changeFocus, children, clearFocus, clickCommandAction, clickUrlAction, defaultHandleClickEvent, defaultHandleGameClickEvent, extractBackground, extractBlurredBackground, extractMenuBackground, extractMenuBackground, extractMenuBackgroundTexture, extractPanorama, extractRenderStateWithTooltipAndSubtitles, extractTransparentBackground, fadeWidgets, fillCrashDetails, findNarratableWidget, getBackgroundMusic, getFont, getNarrationMessage, getRectangle, getTitle, getTooltipFromItem, getUsageNarration, handleDelayedNarration, init, insertText, isAllowedInPortal, isInGameUi, isMouseOver, isPauseScreen, isValidCharacterForName, keyPressed, onClose, onFilesDrop, panoramaShouldSpin, rebuildWidgets, repositionElements, resize, setInitialFocus, setInitialFocus, shouldCloseOnEsc, shouldNarrateNavigation, showsActiveEffects, tick, triggerImmediateNarration, updateNarratedWidget, updateNarrationState, updateNarratorStatus
+added, afterKeyboardAction, afterMouseAction, afterMouseMove, canInterruptWithAnotherScreen, changeFocus, children, clearFocus, clickCommandAction, clickUrlAction, defaultHandleClickEvent, defaultHandleGameClickEvent, extractBackground, extractBlurredBackground, extractMenuBackground, extractMenuBackground, extractMenuBackgroundTexture, extractPanorama, extractRenderStateWithTooltipAndSubtitles, extractTransparentBackground, fadeWidgets, findNarratableWidget, getBackgroundMusic, getFont, getNarrationMessage, getRectangle, getTitle, getTooltipFromItem, getUsageNarration, handleDelayedNarration, init, insertText, isAllowedInPortal, isInGameUi, isInputCaptured, isMouseOver, isPauseScreen, isValidCharacterForName, keyPressed, onClose, onFilesDrop, rebuildWidgets, repositionElements, resize, scheduleNarration, setInitialFocus, setInitialFocus, shouldCloseOnEsc, shouldNarrateNavigation, showsActiveEffects, tick, triggerImmediateNarration, updateNarratedWidget, updateNarrationState, updateNarratorStatus
 :::::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from class&nbsp;net.minecraft.client.gui.components.events.AbstractContainerEventHandler
@@ -132,7 +132,7 @@ charTyped, getBorderForArrowNavigation, getChildAt, getCurrentFocusPath, isFocus
 :::::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from interface&nbsp;net.minecraft.client.gui.components.events.GuiEventListener
-mouseMoved, shouldTakeFocusAfterInteraction
+capturesInput, mouseMoved, shouldTakeFocusAfterInteraction
 :::::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from interface&nbsp;net.minecraft.client.gui.components.TabOrderedElement

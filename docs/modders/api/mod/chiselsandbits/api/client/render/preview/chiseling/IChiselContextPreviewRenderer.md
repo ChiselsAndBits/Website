@@ -4,9 +4,12 @@ aside: false
 sidebar: false 
 ---
 _Package:_ [mod.chiselsandbits.api.client.render.preview.chiseling](index)  
-# Interface IChiselContextPreviewRenderer  
+# Interface IChiselContextPreviewRenderer\<T\>  
+**Type Parameters:**  
+T - The type of the render state which is extracted and submitted.  
+
 ---
-<div class="type-signature"><span class="modifiers">public interface </span><span class="element-name type-name-label">IChiselContextPreviewRenderer</span></div>  
+<div class="type-signature"><span class="modifiers">public interface </span><span class="element-name type-name-label">IChiselContextPreviewRenderer&lt;T&gt;</span></div>  
 
   
 
@@ -23,8 +26,9 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code>net.minecraft.resources.Identifier</code></td><td><code><a href="#getId()" class="member-name-link">getId</a>()</code></td><td><div class="block">The id of teh renderer.</div><br></td></tr>
-  <tr><td><code>void</code></td><td><code><a href="#renderExistingContextsBoundingBox(net.minecraft.client.renderer.LevelRenderer,com.mojang.blaze3d.vertex.PoseStack,net.minecraft.client.renderer.MultiBufferSource.BufferSource,net.minecraft.client.renderer.state.level.LevelRenderState,float,mod.chiselsandbits.api.chiseling.IChiselingContext)" class="member-name-link">renderExistingContextsBoundingBox</a><wbr>(net.minecraft.client.renderer.LevelRenderer&nbsp;levelRenderer,<br> com.mojang.blaze3d.vertex.PoseStack&nbsp;matrixStack,<br> net.minecraft.client.renderer.MultiBufferSource.BufferSource&nbsp;bufferSource,<br> net.minecraft.client.renderer.state.level.LevelRenderState&nbsp;levelRenderState,<br> float&nbsp;partialTicks,<br> <a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling">IChiselingContext</a>&nbsp;currentContextSnapshot)</code></td><td><div class="block">Invoked by the engine to render previews of the given <a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling"><code>IChiselingContext</code></a>.</div><br></td></tr>
+  <tr><td><code><a href="#type-param-T" title="type parameter in IChiselContextPreviewRenderer">T</a></code></td><td><code><a href="#extractState(mod.chiselsandbits.api.chiseling.IChiselingContext,net.minecraft.client.renderer.state.level.LevelRenderState,net.minecraft.client.multiplayer.ClientLevel,net.minecraft.client.Camera,net.minecraft.client.DeltaTracker)" class="member-name-link">extractState</a><wbr>(<a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling">IChiselingContext</a>&nbsp;context,<br> net.minecraft.client.renderer.state.level.LevelRenderState&nbsp;levelRenderState,<br> net.minecraft.client.multiplayer.ClientLevel&nbsp;clientLevel,<br> net.minecraft.client.Camera&nbsp;camera,<br> net.minecraft.client.DeltaTracker&nbsp;deltaTracker)</code></td><td><div class="block">Extracts the state of the renderer to be stored in the render state.</div><br></td></tr>
+  <tr><td><code>net.minecraft.resources.Identifier</code></td><td><code><a href="#getId()" class="member-name-link">getId</a>()</code></td><td><div class="block">The id of the renderer.</div><br></td></tr>
+  <tr><td><code>void</code></td><td><code><a href="#submit(T,net.minecraft.client.renderer.SubmitNodeCollector,com.mojang.blaze3d.vertex.PoseStack,net.minecraft.client.renderer.state.level.LevelRenderState,com.communi.suggestu.scena.core.client.event.ISubmitCustomGeometryEvent.IRenderStateStore)" class="member-name-link">submit</a><wbr>(<a href="#type-param-T" title="type parameter in IChiselContextPreviewRenderer">T</a>&nbsp;renderState,<br> net.minecraft.client.renderer.SubmitNodeCollector&nbsp;submitNodeCollector,<br> com.mojang.blaze3d.vertex.PoseStack&nbsp;poseStack,<br> net.minecraft.client.renderer.state.level.LevelRenderState&nbsp;levelRenderState,<br> com.communi.suggestu.scena.core.client.event.ISubmitCustomGeometryEvent.IRenderStateStore&nbsp;store)</code></td><td><div class="block">Submits the render state to be rendered.</div><br></td></tr>
   </tbody>
 </table>
 == Instance Methods
@@ -33,8 +37,9 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code>net.minecraft.resources.Identifier</code></td><td><code><a href="#getId()" class="member-name-link">getId</a>()</code></td><td><div class="block">The id of teh renderer.</div><br></td></tr>
-  <tr><td><code>void</code></td><td><code><a href="#renderExistingContextsBoundingBox(net.minecraft.client.renderer.LevelRenderer,com.mojang.blaze3d.vertex.PoseStack,net.minecraft.client.renderer.MultiBufferSource.BufferSource,net.minecraft.client.renderer.state.level.LevelRenderState,float,mod.chiselsandbits.api.chiseling.IChiselingContext)" class="member-name-link">renderExistingContextsBoundingBox</a><wbr>(net.minecraft.client.renderer.LevelRenderer&nbsp;levelRenderer,<br> com.mojang.blaze3d.vertex.PoseStack&nbsp;matrixStack,<br> net.minecraft.client.renderer.MultiBufferSource.BufferSource&nbsp;bufferSource,<br> net.minecraft.client.renderer.state.level.LevelRenderState&nbsp;levelRenderState,<br> float&nbsp;partialTicks,<br> <a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling">IChiselingContext</a>&nbsp;currentContextSnapshot)</code></td><td><div class="block">Invoked by the engine to render previews of the given <a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling"><code>IChiselingContext</code></a>.</div><br></td></tr>
+  <tr><td><code><a href="#type-param-T" title="type parameter in IChiselContextPreviewRenderer">T</a></code></td><td><code><a href="#extractState(mod.chiselsandbits.api.chiseling.IChiselingContext,net.minecraft.client.renderer.state.level.LevelRenderState,net.minecraft.client.multiplayer.ClientLevel,net.minecraft.client.Camera,net.minecraft.client.DeltaTracker)" class="member-name-link">extractState</a><wbr>(<a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling">IChiselingContext</a>&nbsp;context,<br> net.minecraft.client.renderer.state.level.LevelRenderState&nbsp;levelRenderState,<br> net.minecraft.client.multiplayer.ClientLevel&nbsp;clientLevel,<br> net.minecraft.client.Camera&nbsp;camera,<br> net.minecraft.client.DeltaTracker&nbsp;deltaTracker)</code></td><td><div class="block">Extracts the state of the renderer to be stored in the render state.</div><br></td></tr>
+  <tr><td><code>net.minecraft.resources.Identifier</code></td><td><code><a href="#getId()" class="member-name-link">getId</a>()</code></td><td><div class="block">The id of the renderer.</div><br></td></tr>
+  <tr><td><code>void</code></td><td><code><a href="#submit(T,net.minecraft.client.renderer.SubmitNodeCollector,com.mojang.blaze3d.vertex.PoseStack,net.minecraft.client.renderer.state.level.LevelRenderState,com.communi.suggestu.scena.core.client.event.ISubmitCustomGeometryEvent.IRenderStateStore)" class="member-name-link">submit</a><wbr>(<a href="#type-param-T" title="type parameter in IChiselContextPreviewRenderer">T</a>&nbsp;renderState,<br> net.minecraft.client.renderer.SubmitNodeCollector&nbsp;submitNodeCollector,<br> com.mojang.blaze3d.vertex.PoseStack&nbsp;poseStack,<br> net.minecraft.client.renderer.state.level.LevelRenderState&nbsp;levelRenderState,<br> com.communi.suggestu.scena.core.client.event.ISubmitCustomGeometryEvent.IRenderStateStore&nbsp;store)</code></td><td><div class="block">Submits the render state to be rendered.</div><br></td></tr>
   </tbody>
 </table>
 == Abstract Methods
@@ -43,8 +48,9 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code>net.minecraft.resources.Identifier</code></td><td><code><a href="#getId()" class="member-name-link">getId</a>()</code></td><td><div class="block">The id of teh renderer.</div><br></td></tr>
-  <tr><td><code>void</code></td><td><code><a href="#renderExistingContextsBoundingBox(net.minecraft.client.renderer.LevelRenderer,com.mojang.blaze3d.vertex.PoseStack,net.minecraft.client.renderer.MultiBufferSource.BufferSource,net.minecraft.client.renderer.state.level.LevelRenderState,float,mod.chiselsandbits.api.chiseling.IChiselingContext)" class="member-name-link">renderExistingContextsBoundingBox</a><wbr>(net.minecraft.client.renderer.LevelRenderer&nbsp;levelRenderer,<br> com.mojang.blaze3d.vertex.PoseStack&nbsp;matrixStack,<br> net.minecraft.client.renderer.MultiBufferSource.BufferSource&nbsp;bufferSource,<br> net.minecraft.client.renderer.state.level.LevelRenderState&nbsp;levelRenderState,<br> float&nbsp;partialTicks,<br> <a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling">IChiselingContext</a>&nbsp;currentContextSnapshot)</code></td><td><div class="block">Invoked by the engine to render previews of the given <a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling"><code>IChiselingContext</code></a>.</div><br></td></tr>
+  <tr><td><code><a href="#type-param-T" title="type parameter in IChiselContextPreviewRenderer">T</a></code></td><td><code><a href="#extractState(mod.chiselsandbits.api.chiseling.IChiselingContext,net.minecraft.client.renderer.state.level.LevelRenderState,net.minecraft.client.multiplayer.ClientLevel,net.minecraft.client.Camera,net.minecraft.client.DeltaTracker)" class="member-name-link">extractState</a><wbr>(<a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling">IChiselingContext</a>&nbsp;context,<br> net.minecraft.client.renderer.state.level.LevelRenderState&nbsp;levelRenderState,<br> net.minecraft.client.multiplayer.ClientLevel&nbsp;clientLevel,<br> net.minecraft.client.Camera&nbsp;camera,<br> net.minecraft.client.DeltaTracker&nbsp;deltaTracker)</code></td><td><div class="block">Extracts the state of the renderer to be stored in the render state.</div><br></td></tr>
+  <tr><td><code>net.minecraft.resources.Identifier</code></td><td><code><a href="#getId()" class="member-name-link">getId</a>()</code></td><td><div class="block">The id of the renderer.</div><br></td></tr>
+  <tr><td><code>void</code></td><td><code><a href="#submit(T,net.minecraft.client.renderer.SubmitNodeCollector,com.mojang.blaze3d.vertex.PoseStack,net.minecraft.client.renderer.state.level.LevelRenderState,com.communi.suggestu.scena.core.client.event.ISubmitCustomGeometryEvent.IRenderStateStore)" class="member-name-link">submit</a><wbr>(<a href="#type-param-T" title="type parameter in IChiselContextPreviewRenderer">T</a>&nbsp;renderState,<br> net.minecraft.client.renderer.SubmitNodeCollector&nbsp;submitNodeCollector,<br> com.mojang.blaze3d.vertex.PoseStack&nbsp;poseStack,<br> net.minecraft.client.renderer.state.level.LevelRenderState&nbsp;levelRenderState,<br> com.communi.suggestu.scena.core.client.event.ISubmitCustomGeometryEvent.IRenderStateStore&nbsp;store)</code></td><td><div class="block">Submits the render state to be rendered.</div><br></td></tr>
   </tbody>
 </table>
 :::
@@ -70,7 +76,7 @@ Method Summary
 == getId
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="return-type">net.minecraft.resources.Identifier</span>&nbsp;<span class="element-name">getId</span>()</div>
-The id of teh renderer.
+The id of the renderer.
 Used to give the player a selection option for the preview renderer.
 <dl class="notes">
 <dt>Returns:</dt>
@@ -82,26 +88,51 @@ Used to give the player a selection option for the preview renderer.
 
 </section>
 
-<section id="renderExistingContextsBoundingBox(net.minecraft.client.renderer.LevelRenderer,com.mojang.blaze3d.vertex.PoseStack,net.minecraft.client.renderer.MultiBufferSource.BufferSource,net.minecraft.client.renderer.state.level.LevelRenderState,float,mod.chiselsandbits.api.chiseling.IChiselingContext)">
+<section id="extractState(mod.chiselsandbits.api.chiseling.IChiselingContext,net.minecraft.client.renderer.state.level.LevelRenderState,net.minecraft.client.multiplayer.ClientLevel,net.minecraft.client.Camera,net.minecraft.client.DeltaTracker)">
 
 :::tabs
-== renderExistingContextsBoundingBox
+== extractState
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">renderExistingContextsBoundingBox</span><wbr><span class="parameters">(net.minecraft.client.renderer.LevelRenderer&nbsp;levelRenderer,
- com.mojang.blaze3d.vertex.PoseStack&nbsp;matrixStack,
- net.minecraft.client.renderer.MultiBufferSource.BufferSource&nbsp;bufferSource,
+<div class="member-signature"><span class="return-type"><a href="#type-param-T" title="type parameter in IChiselContextPreviewRenderer">T</a></span>&nbsp;<span class="element-name">extractState</span><wbr><span class="parameters">(<a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling">IChiselingContext</a>&nbsp;context,
  net.minecraft.client.renderer.state.level.LevelRenderState&nbsp;levelRenderState,
- float&nbsp;partialTicks,
- <a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling">IChiselingContext</a>&nbsp;currentContextSnapshot)</span></div>
-Invoked by the engine to render previews of the given <a href="../../../../chiseling/IChiselingContext.html" title="interface in mod.chiselsandbits.api.chiseling"><code>IChiselingContext</code></a>.
+ net.minecraft.client.multiplayer.ClientLevel&nbsp;clientLevel,
+ net.minecraft.client.Camera&nbsp;camera,
+ net.minecraft.client.DeltaTracker&nbsp;deltaTracker)</span></div>
+Extracts the state of the renderer to be stored in the render state.
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>levelRenderer</code> - The level renderer in which the bounding box is being rendered.</dd>
-<dd><code>matrixStack</code> - The matrix stack to render into.</dd>
-<dd><code>bufferSource</code> - The buffer source to get the outline vertex consumers for-</dd>
-<dd><code>levelRenderState</code> - The current level render state</dd>
-<dd><code>partialTicks</code> - The partial ticks</dd>
-<dd><code>currentContextSnapshot</code> - The current snapshot to render.</dd>
+<dd><code>context</code> - The chiseling context to extract the state from.</dd>
+<dd><code>levelRenderState</code> - The current level render state.</dd>
+<dd><code>clientLevel</code> - The client level in which the preview is being rendered.</dd>
+<dd><code>camera</code> - The camera which is used to render the preview.</dd>
+<dd><code>deltaTracker</code> - The delta tracker which is used to render the preview.</dd>
+<dt>Returns:</dt>
+<dd>The state of the renderer to be stored in the render state.</dd>
+</dl>
+</div>
+:::
+
+
+</section>
+
+<section id="submit(T,net.minecraft.client.renderer.SubmitNodeCollector,com.mojang.blaze3d.vertex.PoseStack,net.minecraft.client.renderer.state.level.LevelRenderState,com.communi.suggestu.scena.core.client.event.ISubmitCustomGeometryEvent.IRenderStateStore)">
+
+:::tabs
+== submit
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">submit</span><wbr><span class="parameters">(<a href="#type-param-T" title="type parameter in IChiselContextPreviewRenderer">T</a>&nbsp;renderState,
+ net.minecraft.client.renderer.SubmitNodeCollector&nbsp;submitNodeCollector,
+ com.mojang.blaze3d.vertex.PoseStack&nbsp;poseStack,
+ net.minecraft.client.renderer.state.level.LevelRenderState&nbsp;levelRenderState,
+ com.communi.suggestu.scena.core.client.event.ISubmitCustomGeometryEvent.IRenderStateStore&nbsp;store)</span></div>
+Submits the render state to be rendered.
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>renderState</code> - The render state to be rendered.</dd>
+<dd><code>submitNodeCollector</code> - The submit node collector.</dd>
+<dd><code>poseStack</code> - The pose stack.</dd>
+<dd><code>levelRenderState</code> - The level render state.</dd>
+<dd><code>store</code> - The render state store.</dd>
 </dl>
 </div>
 :::

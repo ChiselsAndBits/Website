@@ -40,6 +40,7 @@ Translation keys for the mod's chisel modes, help text, UI labels, and operation
   <tr><td><code><a href="#BitBagMoreEntries" class="member-name-link">BitBagMoreEntries</a></code></td><td><div class="block">Translation key for localized text for bit bag more entries; resource id <code>mod.chiselsandbits.bit-bag-more-entries</code>.</div><br></td></tr>
   <tr><td><code><a href="#BitOptionPlace" class="member-name-link">BitOptionPlace</a></code></td><td><div class="block">Translation key for a bit placement option label; resource id <code>mod.chiselsandbits.bitoption.place</code>.</div><br></td></tr>
   <tr><td><code><a href="#BitOptionReplace" class="member-name-link">BitOptionReplace</a></code></td><td><div class="block">Translation key for a bit placement option label; resource id <code>mod.chiselsandbits.bitoption.replace</code>.</div><br></td></tr>
+  <tr><td><code><a href="#CanNotExportNoneMultiStateBlock" class="member-name-link">CanNotExportNoneMultiStateBlock</a></code></td><td><div class="block">Translation key for the error which is displayed if the block that the player wants to export is not a multistate block; resource id <code>mod.chiselsandbits.patterns.export.failed.none-multistate-block</code>.</div><br></td></tr>
   <tr><td><code><a href="#CanNotRedo" class="member-name-link">CanNotRedo</a></code></td><td><div class="block">Translation key for change-tracking undo or redo feedback; resource id <code>mod.chiselsandbits.change-tracking.redo.failed</code>.</div><br></td></tr>
   <tr><td><code><a href="#CanNotUndo" class="member-name-link">CanNotUndo</a></code></td><td><div class="block">Translation key for change-tracking undo or redo feedback; resource id <code>mod.chiselsandbits.change-tracking.undo.failed</code>.</div><br></td></tr>
   <tr><td><code><a href="#ChangeTrackerOperations" class="member-name-link">ChangeTrackerOperations</a></code></td><td><div class="block">Translation key for a user-interface component label; resource id <code>mod.chiselsandbits.ui-components.change-tracker.operations.name</code>.</div><br></td></tr>
@@ -178,6 +179,11 @@ Translation keys for the mod's chisel modes, help text, UI labels, and operation
   <tr><td><code><a href="#LongHelpTapeMeasure" class="member-name-link">LongHelpTapeMeasure</a></code></td><td><div class="block">Translation key for help text for TapeMeasure; resource id <code>mod.chiselsandbits.help.tape_measure.long</code>.</div><br></td></tr>
   <tr><td><code><a href="#LongHelpWrench" class="member-name-link">LongHelpWrench</a></code></td><td><div class="block">Translation key for help text for Wrench; resource id <code>mod.chiselsandbits.help.wrench.long</code>.</div><br></td></tr>
   <tr><td><code><a href="#LongModificationTableHelp" class="member-name-link">LongModificationTableHelp</a></code></td><td><div class="block">Translation key for localized text for long modification table help; resource id <code>mod.chiselsandbits.modification.table.help.long</code>.</div><br></td></tr>
+  <tr><td><code><a href="#MeasurementLengthBit" class="member-name-link">MeasurementLengthBit</a></code></td><td><div class="block">Translation key for the measurement unit for lengths in bits; resource id <code>mod.chiselsandbits.measurement.lengths.bit</code>.</div><br></td></tr>
+  <tr><td><code><a href="#MeasurementLengthBlock" class="member-name-link">MeasurementLengthBlock</a></code></td><td><div class="block">Translation key for the measurement unit for lengths in blocks; resource id <code>mod.chiselsandbits.measurement.lengths.block</code>.</div><br></td></tr>
+  <tr><td><code><a href="#MeasurementOwnedByPlayer" class="member-name-link">MeasurementOwnedByPlayer</a></code></td><td><div class="block">Translation key for the display of measurements owned by another player; resource id <code>mod.chiselsandbits.measurement.owned.by.player</code>.</div><br></td></tr>
+  <tr><td><code><a href="#MeasurementOwnedByUnknown" class="member-name-link">MeasurementOwnedByUnknown</a></code></td><td><div class="block">Translation key for the display of measurements owned by an unknown player; resource id <code>mod.chiselsandbits.measurement.owned.by.unknown</code>.</div><br></td></tr>
+  <tr><td><code><a href="#MeasurementOwnedByYou" class="member-name-link">MeasurementOwnedByYou</a></code></td><td><div class="block">Translation key for the display of measurements owned by you; resource id <code>mod.chiselsandbits.measurement.owned.by.you</code>.</div><br></td></tr>
   <tr><td><code><a href="#ModificationTableHelp" class="member-name-link">ModificationTableHelp</a></code></td><td><div class="block">Translation key for localized text for modification table help; resource id <code>mod.chiselsandbits.modification.table.help</code>.</div><br></td></tr>
   <tr><td><code><a href="#noBind" class="member-name-link">noBind</a></code></td><td><div class="block">Translation key for help text for noBind; resource id <code>mod.chiselsandbits.help.nobind</code>.</div><br></td></tr>
   <tr><td><code><a href="#NonFiltered" class="member-name-link">NonFiltered</a></code></td><td><div class="block">Translation key for localized text for non filtered; resource id <code>mod.chiselsandbits.bag-pick-up.non-filtered</code>.</div><br></td></tr>
@@ -3041,6 +3047,84 @@ Translation key for localized text for non filtered; resource id <code>mod.chise
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="LocalStrings.html" title="enum class in mod.chiselsandbits.api.util">LocalStrings</a></span>&nbsp;<span class="element-name">HelpBagPickupMode</span></div>
 Translation key for help text for BagPickupMode; resource id <code>mod.chiselsandbits.help.bit_bag.pickup-mode</code>.
+</div>
+:::
+
+
+</section>
+
+<section id="MeasurementLengthBit">
+
+:::tabs
+== MeasurementLengthBit
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="LocalStrings.html" title="enum class in mod.chiselsandbits.api.util">LocalStrings</a></span>&nbsp;<span class="element-name">MeasurementLengthBit</span></div>
+Translation key for the measurement unit for lengths in bits; resource id <code>mod.chiselsandbits.measurement.lengths.bit</code>.
+</div>
+:::
+
+
+</section>
+
+<section id="MeasurementLengthBlock">
+
+:::tabs
+== MeasurementLengthBlock
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="LocalStrings.html" title="enum class in mod.chiselsandbits.api.util">LocalStrings</a></span>&nbsp;<span class="element-name">MeasurementLengthBlock</span></div>
+Translation key for the measurement unit for lengths in blocks; resource id <code>mod.chiselsandbits.measurement.lengths.block</code>.
+</div>
+:::
+
+
+</section>
+
+<section id="MeasurementOwnedByYou">
+
+:::tabs
+== MeasurementOwnedByYou
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="LocalStrings.html" title="enum class in mod.chiselsandbits.api.util">LocalStrings</a></span>&nbsp;<span class="element-name">MeasurementOwnedByYou</span></div>
+Translation key for the display of measurements owned by you; resource id <code>mod.chiselsandbits.measurement.owned.by.you</code>.
+</div>
+:::
+
+
+</section>
+
+<section id="MeasurementOwnedByPlayer">
+
+:::tabs
+== MeasurementOwnedByPlayer
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="LocalStrings.html" title="enum class in mod.chiselsandbits.api.util">LocalStrings</a></span>&nbsp;<span class="element-name">MeasurementOwnedByPlayer</span></div>
+Translation key for the display of measurements owned by another player; resource id <code>mod.chiselsandbits.measurement.owned.by.player</code>.
+</div>
+:::
+
+
+</section>
+
+<section id="MeasurementOwnedByUnknown">
+
+:::tabs
+== MeasurementOwnedByUnknown
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="LocalStrings.html" title="enum class in mod.chiselsandbits.api.util">LocalStrings</a></span>&nbsp;<span class="element-name">MeasurementOwnedByUnknown</span></div>
+Translation key for the display of measurements owned by an unknown player; resource id <code>mod.chiselsandbits.measurement.owned.by.unknown</code>.
+</div>
+:::
+
+
+</section>
+
+<section id="CanNotExportNoneMultiStateBlock">
+
+:::tabs
+== CanNotExportNoneMultiStateBlock
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="LocalStrings.html" title="enum class in mod.chiselsandbits.api.util">LocalStrings</a></span>&nbsp;<span class="element-name">CanNotExportNoneMultiStateBlock</span></div>
+Translation key for the error which is displayed if the block that the player wants to export is not a multistate block; resource id <code>mod.chiselsandbits.patterns.export.failed.none-multistate-block</code>.
 </div>
 :::
 

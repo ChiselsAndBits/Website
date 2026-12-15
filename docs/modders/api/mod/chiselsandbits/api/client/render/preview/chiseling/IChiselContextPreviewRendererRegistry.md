@@ -24,9 +24,9 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code><a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a></code></td><td><code><a href="#getCurrent()" class="member-name-link">getCurrent</a>()</code></td><td><div class="block">The currently configured renderer as per configuration of the player.</div><br></td></tr>
+  <tr><td><code><a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a><wbr>&lt;?&gt;</code></td><td><code><a href="#getCurrent()" class="member-name-link">getCurrent</a>()</code></td><td><div class="block">The currently configured renderer as per configuration of the player.</div><br></td></tr>
   <tr><td><code>static <a href="IChiselContextPreviewRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRendererRegistry</a></code></td><td><code><a href="#getInstance()" class="member-name-link">getInstance</a>()</code></td><td><div class="block">Returns the shared chisel context preview renderer registry instance.</div><br></td></tr>
-  <tr><td><code><a href="IChiselContextPreviewRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRendererRegistry</a></code></td><td><code><a href="#register(mod.chiselsandbits.api.client.render.preview.chiseling.IChiselContextPreviewRenderer...)" class="member-name-link">register</a><wbr>(<a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a>...&nbsp;renderers)</code></td><td><div class="block">Adds the passed in renderer instances as possible candidates.</div><br></td></tr>
+  <tr><td><code><a href="IChiselContextPreviewRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRendererRegistry</a></code></td><td><code><a href="#register(mod.chiselsandbits.api.client.render.preview.chiseling.IChiselContextPreviewRenderer...)" class="member-name-link">register</a><wbr>(<a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a>&lt;?&gt;...&nbsp;renderers)</code></td><td><div class="block">Adds the passed in renderer instances as possible candidates.</div><br></td></tr>
   </tbody>
 </table>
 == Static Methods
@@ -44,8 +44,8 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code><a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a></code></td><td><code><a href="#getCurrent()" class="member-name-link">getCurrent</a>()</code></td><td><div class="block">The currently configured renderer as per configuration of the player.</div><br></td></tr>
-  <tr><td><code><a href="IChiselContextPreviewRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRendererRegistry</a></code></td><td><code><a href="#register(mod.chiselsandbits.api.client.render.preview.chiseling.IChiselContextPreviewRenderer...)" class="member-name-link">register</a><wbr>(<a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a>...&nbsp;renderers)</code></td><td><div class="block">Adds the passed in renderer instances as possible candidates.</div><br></td></tr>
+  <tr><td><code><a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a><wbr>&lt;?&gt;</code></td><td><code><a href="#getCurrent()" class="member-name-link">getCurrent</a>()</code></td><td><div class="block">The currently configured renderer as per configuration of the player.</div><br></td></tr>
+  <tr><td><code><a href="IChiselContextPreviewRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRendererRegistry</a></code></td><td><code><a href="#register(mod.chiselsandbits.api.client.render.preview.chiseling.IChiselContextPreviewRenderer...)" class="member-name-link">register</a><wbr>(<a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a>&lt;?&gt;...&nbsp;renderers)</code></td><td><div class="block">Adds the passed in renderer instances as possible candidates.</div><br></td></tr>
   </tbody>
 </table>
 == Abstract Methods
@@ -54,8 +54,8 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code><a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a></code></td><td><code><a href="#getCurrent()" class="member-name-link">getCurrent</a>()</code></td><td><div class="block">The currently configured renderer as per configuration of the player.</div><br></td></tr>
-  <tr><td><code><a href="IChiselContextPreviewRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRendererRegistry</a></code></td><td><code><a href="#register(mod.chiselsandbits.api.client.render.preview.chiseling.IChiselContextPreviewRenderer...)" class="member-name-link">register</a><wbr>(<a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a>...&nbsp;renderers)</code></td><td><div class="block">Adds the passed in renderer instances as possible candidates.</div><br></td></tr>
+  <tr><td><code><a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a><wbr>&lt;?&gt;</code></td><td><code><a href="#getCurrent()" class="member-name-link">getCurrent</a>()</code></td><td><div class="block">The currently configured renderer as per configuration of the player.</div><br></td></tr>
+  <tr><td><code><a href="IChiselContextPreviewRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRendererRegistry</a></code></td><td><code><a href="#register(mod.chiselsandbits.api.client.render.preview.chiseling.IChiselContextPreviewRenderer...)" class="member-name-link">register</a><wbr>(<a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a>&lt;?&gt;...&nbsp;renderers)</code></td><td><div class="block">Adds the passed in renderer instances as possible candidates.</div><br></td></tr>
   </tbody>
 </table>
 :::
@@ -97,7 +97,7 @@ Returns the shared chisel context preview renderer registry instance.
 :::tabs
 == getCurrent
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a></span>&nbsp;<span class="element-name">getCurrent</span>()</div>
+<div class="member-signature"><span class="return-type"><a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a>&lt;?&gt;</span>&nbsp;<span class="element-name">getCurrent</span>()</div>
 The currently configured renderer as per configuration of the player.
 <dl class="notes">
 <dt>Returns:</dt>
@@ -114,7 +114,7 @@ The currently configured renderer as per configuration of the player.
 :::tabs
 == register
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="IChiselContextPreviewRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRendererRegistry</a></span>&nbsp;<span class="element-name">register</span><wbr><span class="parameters">(<a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a>...&nbsp;renderers)</span></div>
+<div class="member-signature"><span class="return-type"><a href="IChiselContextPreviewRendererRegistry.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRendererRegistry</a></span>&nbsp;<span class="element-name">register</span><wbr><span class="parameters">(<a href="IChiselContextPreviewRenderer.html" title="interface in mod.chiselsandbits.api.client.render.preview.chiseling">IChiselContextPreviewRenderer</a>&lt;?&gt;...&nbsp;renderers)</span></div>
 Adds the passed in renderer instances as possible candidates.
 <dl class="notes">
 <dt>Parameters:</dt>

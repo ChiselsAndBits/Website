@@ -6,11 +6,11 @@ sidebar: false
 _Package:_ [mod.chiselsandbits.api.item.chisel](index)  
 # Interface IChiselingItem  
 **All Extended Interfaces:**  
-[IChangeTrackingItem](../change/IChangeTrackingItem), [ILeftClickControllingItem](../click/ILeftClickControllingItem), [IWithHighlightItem](../withhighlight/IWithHighlightItem), [IWithModeItem\<IChiselMode\>](../withmode/IWithModeItem)  
+[IChangeTrackingItem](../change/IChangeTrackingItem), [ILeftClickControllingItem](../click/ILeftClickControllingItem), [IWithModeItem\<IChiselMode\>](../withmode/IWithModeItem)  
 
 ---
 <div class="type-signature"><span class="modifiers">public interface </span><span class="element-name type-name-label">IChiselingItem</span><span class="extends-implements"><br/>  
-extends <a href="../click/ILeftClickControllingItem.html" title="interface in mod.chiselsandbits.api.item.click">ILeftClickControllingItem</a>, <a href="../withmode/IWithModeItem.html" title="interface in mod.chiselsandbits.api.item.withmode">IWithModeItem</a>&lt;<a href="../../chiseling/mode/IChiselMode.html" title="interface in mod.chiselsandbits.api.chiseling.mode">IChiselMode</a>&gt;, <a href="../withhighlight/IWithHighlightItem.html" title="interface in mod.chiselsandbits.api.item.withhighlight">IWithHighlightItem</a>, <a href="../change/IChangeTrackingItem.html" title="interface in mod.chiselsandbits.api.item.change">IChangeTrackingItem</a></span></div>  
+extends <a href="../click/ILeftClickControllingItem.html" title="interface in mod.chiselsandbits.api.item.click">ILeftClickControllingItem</a>, <a href="../withmode/IWithModeItem.html" title="interface in mod.chiselsandbits.api.item.withmode">IWithModeItem</a>&lt;<a href="../../chiseling/mode/IChiselMode.html" title="interface in mod.chiselsandbits.api.chiseling.mode">IChiselMode</a>&gt;, <a href="../change/IChangeTrackingItem.html" title="interface in mod.chiselsandbits.api.item.change">IChangeTrackingItem</a></span></div>  
 
   
 
@@ -52,10 +52,6 @@ Method Summary
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from interface&nbsp;mod.chiselsandbits.api.item.click.<a href="../click/ILeftClickControllingItem.html" title="interface in mod.chiselsandbits.api.item.click">ILeftClickControllingItem</a>
 <a href="../click/ILeftClickControllingItem.html#canUse(net.minecraft.world.entity.player.Player,net.minecraft.world.item.ItemStack)" title="canUse(Player, ItemStack)">canUse</a>, <a href="../click/ILeftClickControllingItem.html#handleLeftClickProcessing(net.minecraft.world.entity.player.Player,net.minecraft.world.InteractionHand,net.minecraft.core.BlockPos,net.minecraft.core.Direction,mod.chiselsandbits.api.item.click.ClickProcessingState)" title="handleLeftClickProcessing(Player, InteractionHand, BlockPos, Direction, ClickProcessingState)">handleLeftClickProcessing</a>, <a href="../click/ILeftClickControllingItem.html#onLeftClickProcessingEnd(net.minecraft.world.entity.player.Player,net.minecraft.world.item.ItemStack)" title="onLeftClickProcessingEnd(Player, ItemStack)">onLeftClickProcessingEnd</a>
-:::::
-<!-- JavaMarkContainer Depth: 1 -->
-::::: tip Methods inherited from interface&nbsp;mod.chiselsandbits.api.item.withhighlight.<a href="../withhighlight/IWithHighlightItem.html" title="interface in mod.chiselsandbits.api.item.withhighlight">IWithHighlightItem</a>
-<a href="../withhighlight/IWithHighlightItem.html#renderHighlight(net.minecraft.world.entity.player.Player,net.minecraft.client.renderer.LevelRenderer,com.mojang.blaze3d.vertex.PoseStack,net.minecraft.client.renderer.MultiBufferSource.BufferSource,net.minecraft.client.renderer.state.level.LevelRenderState,float)" title="renderHighlight(Player, LevelRenderer, PoseStack, MultiBufferSource.BufferSource, LevelRenderState, float)">renderHighlight</a>, <a href="../withhighlight/IWithHighlightItem.html#shouldDrawDefaultHighlight(net.minecraft.world.entity.player.Player)" title="shouldDrawDefaultHighlight(Player)">shouldDrawDefaultHighlight</a>
 :::::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from interface&nbsp;mod.chiselsandbits.api.item.withmode.<a href="../withmode/IWithModeItem.html" title="interface in mod.chiselsandbits.api.item.withmode">IWithModeItem</a>

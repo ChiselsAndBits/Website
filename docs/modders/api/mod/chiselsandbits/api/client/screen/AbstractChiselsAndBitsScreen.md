@@ -37,7 +37,7 @@ net.minecraft.client.gui.screens.Screen.NarratableSearchResult
 Field Summary  
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Fields inherited from class&nbsp;net.minecraft.client.gui.screens.Screen
-children, FADE_IN_TIME, font, FOOTER_SEPARATOR, HEADER_SEPARATOR, height, INWORLD_FOOTER_SEPARATOR, INWORLD_HEADER_SEPARATOR, MENU_BACKGROUND, minecraft, narratables, narratorButton, screenExecutor, title, width
+children, FADE_IN_TIME, font, FOOTER_SEPARATOR, HEADER_SEPARATOR, height, INWORLD_MENU_LIST_BACKGROUND, MENU_BACKGROUND, MENU_LIST_BACKGROUND, minecraft, narratables, narratorButton, screenExecutor, title, width
 :::::
   
   
@@ -65,14 +65,13 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code>protected &lt;T extends net.minecraft.client.gui.components.Renderable&gt;<br>T</code></td><td><code><a href="#addRenderableOnly(T)" class="member-name-link">addRenderableOnly</a><wbr>(T&nbsp;widget)</code></td><td>&nbsp;</td></tr>
   <tr><td><code>&lt;T extends net.minecraft.client.gui.components.events.GuiEventListener &amp; net.minecraft.client.gui.components.Renderable &amp; net.minecraft.client.gui.narration.NarratableEntry&gt;<br>T</code></td><td><code><a href="#addRenderableWidget(T)" class="member-name-link">addRenderableWidget</a><wbr>(T&nbsp;button)</code></td><td>&nbsp;</td></tr>
   <tr><td><code>&lt;T extends net.minecraft.client.gui.components.events.GuiEventListener &amp; net.minecraft.client.gui.narration.NarratableEntry&gt;<br>T</code></td><td><code><a href="#addWidget(T)" class="member-name-link">addWidget</a><wbr>(T&nbsp;widget)</code></td><td>&nbsp;</td></tr>
   <tr><td><code>protected void</code></td><td><code><a href="#clearWidgets()" class="member-name-link">clearWidgets</a>()</code></td><td>&nbsp;</td></tr>
-  <tr><td><code>void</code></td><td><code><a href="#extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor,int,int,float)" class="member-name-link">extractRenderState</a><wbr>(net.minecraft.client.gui.GuiGraphicsExtractor&nbsp;guiGraphics,<br> int&nbsp;mouseX,<br> int&nbsp;mouseY,<br> float&nbsp;partialTickTime)</code></td><td>&nbsp;</td></tr>
+  <tr><td><code>void</code></td><td><code><a href="#extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor)" class="member-name-link">extractRenderState</a><wbr>(net.minecraft.client.gui.GuiGraphicsExtractor&nbsp;guiGraphics)</code></td><td>&nbsp;</td></tr>
   <tr><td><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="widget/IChiselsAndBitsWidget.html" title="interface in mod.chiselsandbits.api.client.screen.widget">IChiselsAndBitsWidget</a>&gt;</code></td><td><code><a href="#getWidgets()" class="member-name-link">getWidgets</a>()</code></td><td><div class="block">Returns the widgets which are included in the screen.</div><br></td></tr>
+  <tr><td><code>boolean</code></td><td><code><a href="#hasBeenInitialized()" class="member-name-link">hasBeenInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
   <tr><td><code>protected void</code></td><td><code><a href="#init()" class="member-name-link">init</a>()</code></td><td>&nbsp;</td></tr>
-  <tr><td><code>boolean</code></td><td><code><a href="#isInitialized()" class="member-name-link">isInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
   <tr><td><code>void</code></td><td><code><a href="#removed()" class="member-name-link">removed</a>()</code></td><td>&nbsp;</td></tr>
   <tr><td><code>void</code></td><td><code><a href="#removeWidget(net.minecraft.client.gui.components.events.GuiEventListener)" class="member-name-link">removeWidget</a><wbr>(net.minecraft.client.gui.components.events.GuiEventListener&nbsp;listener)</code></td><td>&nbsp;</td></tr>
   </tbody>
@@ -83,14 +82,13 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code>protected &lt;T extends net.minecraft.client.gui.components.Renderable&gt;<br>T</code></td><td><code><a href="#addRenderableOnly(T)" class="member-name-link">addRenderableOnly</a><wbr>(T&nbsp;widget)</code></td><td>&nbsp;</td></tr>
   <tr><td><code>&lt;T extends net.minecraft.client.gui.components.events.GuiEventListener &amp; net.minecraft.client.gui.components.Renderable &amp; net.minecraft.client.gui.narration.NarratableEntry&gt;<br>T</code></td><td><code><a href="#addRenderableWidget(T)" class="member-name-link">addRenderableWidget</a><wbr>(T&nbsp;button)</code></td><td>&nbsp;</td></tr>
   <tr><td><code>&lt;T extends net.minecraft.client.gui.components.events.GuiEventListener &amp; net.minecraft.client.gui.narration.NarratableEntry&gt;<br>T</code></td><td><code><a href="#addWidget(T)" class="member-name-link">addWidget</a><wbr>(T&nbsp;widget)</code></td><td>&nbsp;</td></tr>
   <tr><td><code>protected void</code></td><td><code><a href="#clearWidgets()" class="member-name-link">clearWidgets</a>()</code></td><td>&nbsp;</td></tr>
-  <tr><td><code>void</code></td><td><code><a href="#extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor,int,int,float)" class="member-name-link">extractRenderState</a><wbr>(net.minecraft.client.gui.GuiGraphicsExtractor&nbsp;guiGraphics,<br> int&nbsp;mouseX,<br> int&nbsp;mouseY,<br> float&nbsp;partialTickTime)</code></td><td>&nbsp;</td></tr>
+  <tr><td><code>void</code></td><td><code><a href="#extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor)" class="member-name-link">extractRenderState</a><wbr>(net.minecraft.client.gui.GuiGraphicsExtractor&nbsp;guiGraphics)</code></td><td>&nbsp;</td></tr>
   <tr><td><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="widget/IChiselsAndBitsWidget.html" title="interface in mod.chiselsandbits.api.client.screen.widget">IChiselsAndBitsWidget</a>&gt;</code></td><td><code><a href="#getWidgets()" class="member-name-link">getWidgets</a>()</code></td><td><div class="block">Returns the widgets which are included in the screen.</div><br></td></tr>
+  <tr><td><code>boolean</code></td><td><code><a href="#hasBeenInitialized()" class="member-name-link">hasBeenInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
   <tr><td><code>protected void</code></td><td><code><a href="#init()" class="member-name-link">init</a>()</code></td><td>&nbsp;</td></tr>
-  <tr><td><code>boolean</code></td><td><code><a href="#isInitialized()" class="member-name-link">isInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
   <tr><td><code>void</code></td><td><code><a href="#removed()" class="member-name-link">removed</a>()</code></td><td>&nbsp;</td></tr>
   <tr><td><code>void</code></td><td><code><a href="#removeWidget(net.minecraft.client.gui.components.events.GuiEventListener)" class="member-name-link">removeWidget</a><wbr>(net.minecraft.client.gui.components.events.GuiEventListener&nbsp;listener)</code></td><td>&nbsp;</td></tr>
   </tbody>
@@ -101,14 +99,13 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code>protected &lt;T extends net.minecraft.client.gui.components.Renderable&gt;<br>T</code></td><td><code><a href="#addRenderableOnly(T)" class="member-name-link">addRenderableOnly</a><wbr>(T&nbsp;widget)</code></td><td>&nbsp;</td></tr>
   <tr><td><code>&lt;T extends net.minecraft.client.gui.components.events.GuiEventListener &amp; net.minecraft.client.gui.components.Renderable &amp; net.minecraft.client.gui.narration.NarratableEntry&gt;<br>T</code></td><td><code><a href="#addRenderableWidget(T)" class="member-name-link">addRenderableWidget</a><wbr>(T&nbsp;button)</code></td><td>&nbsp;</td></tr>
   <tr><td><code>&lt;T extends net.minecraft.client.gui.components.events.GuiEventListener &amp; net.minecraft.client.gui.narration.NarratableEntry&gt;<br>T</code></td><td><code><a href="#addWidget(T)" class="member-name-link">addWidget</a><wbr>(T&nbsp;widget)</code></td><td>&nbsp;</td></tr>
   <tr><td><code>protected void</code></td><td><code><a href="#clearWidgets()" class="member-name-link">clearWidgets</a>()</code></td><td>&nbsp;</td></tr>
-  <tr><td><code>void</code></td><td><code><a href="#extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor,int,int,float)" class="member-name-link">extractRenderState</a><wbr>(net.minecraft.client.gui.GuiGraphicsExtractor&nbsp;guiGraphics,<br> int&nbsp;mouseX,<br> int&nbsp;mouseY,<br> float&nbsp;partialTickTime)</code></td><td>&nbsp;</td></tr>
+  <tr><td><code>void</code></td><td><code><a href="#extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor)" class="member-name-link">extractRenderState</a><wbr>(net.minecraft.client.gui.GuiGraphicsExtractor&nbsp;guiGraphics)</code></td><td>&nbsp;</td></tr>
   <tr><td><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="widget/IChiselsAndBitsWidget.html" title="interface in mod.chiselsandbits.api.client.screen.widget">IChiselsAndBitsWidget</a>&gt;</code></td><td><code><a href="#getWidgets()" class="member-name-link">getWidgets</a>()</code></td><td><div class="block">Returns the widgets which are included in the screen.</div><br></td></tr>
+  <tr><td><code>boolean</code></td><td><code><a href="#hasBeenInitialized()" class="member-name-link">hasBeenInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
   <tr><td><code>protected void</code></td><td><code><a href="#init()" class="member-name-link">init</a>()</code></td><td>&nbsp;</td></tr>
-  <tr><td><code>boolean</code></td><td><code><a href="#isInitialized()" class="member-name-link">isInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
   <tr><td><code>void</code></td><td><code><a href="#removed()" class="member-name-link">removed</a>()</code></td><td>&nbsp;</td></tr>
   <tr><td><code>void</code></td><td><code><a href="#removeWidget(net.minecraft.client.gui.components.events.GuiEventListener)" class="member-name-link">removeWidget</a><wbr>(net.minecraft.client.gui.components.events.GuiEventListener&nbsp;listener)</code></td><td>&nbsp;</td></tr>
   </tbody>
@@ -116,7 +113,7 @@ Method Summary
 :::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from class&nbsp;net.minecraft.client.gui.screens.Screen
-added, afterKeyboardAction, afterMouseAction, afterMouseMove, canInterruptWithAnotherScreen, changeFocus, children, clearFocus, clickCommandAction, clickUrlAction, defaultHandleClickEvent, defaultHandleGameClickEvent, extractBackground, extractBlurredBackground, extractMenuBackground, extractMenuBackground, extractMenuBackgroundTexture, extractPanorama, extractRenderStateWithTooltipAndSubtitles, extractTransparentBackground, fadeWidgets, findNarratableWidget, getBackgroundMusic, getFont, getNarrationMessage, getRectangle, getTitle, getTooltipFromItem, getUsageNarration, handleDelayedNarration, init, insertText, isAllowedInPortal, isInGameUi, isInputCaptured, isMouseOver, isPauseScreen, isValidCharacterForName, keyPressed, onClose, onFilesDrop, rebuildWidgets, repositionElements, resize, scheduleNarration, setInitialFocus, setInitialFocus, shouldCloseOnEsc, shouldNarrateNavigation, showsActiveEffects, tick, triggerImmediateNarration, updateNarratedWidget, updateNarrationState, updateNarratorStatus
+added, afterKeyboardAction, afterMouseAction, afterMouseMove, canInterruptWithAnotherScreen, changeFocus, children, clearFocus, clickCommandAction, clickUrlAction, defaultHandleClickEvent, defaultHandleGameClickEvent, extractBackground, extractBackgroundScreen, extractBlurredBackground, extractListSeparators, extractListSeparators, extractMenuBackground, extractMenuBackground, extractMenuBackgroundTexture, extractPanorama, extractRenderStateWithTooltipAndSubtitles, extractTransparentBackground, fadeWidgets, findNarratableWidget, getBackgroundMusic, getFont, getNarrationMessage, getRectangle, getTitle, getTooltipFromItem, getUsageNarration, handleDelayedNarration, init, insertText, isAllowedInPortal, isInGameUi, isInitialized, isInputCaptured, isMouseOver, isPauseScreen, isValidCharacterForName, keyPressed, onClose, onFilesDrop, rebuildWidgets, repositionElements, resize, scheduleNarration, setInitialFocus, setInitialFocus, shouldCloseOnEsc, shouldNarrateNavigation, showsActiveEffects, tick, triggerImmediateNarration, update, updateNarratedWidget, updateNarrationState, updateNarratorStatus
 :::::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from class&nbsp;net.minecraft.client.gui.components.events.AbstractContainerEventHandler
@@ -207,23 +204,6 @@ Creates a new screen, playing the narration message when opened.
 
 </section>
 
-<section id="addRenderableOnly(T)">
-
-:::tabs
-== addRenderableOnly
-<div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="type-parameters">&lt;T extends net.minecraft.client.gui.components.Renderable&gt;</span>
-<span class="return-type">T</span>&nbsp;<span class="element-name">addRenderableOnly</span><wbr><span class="parameters">(T&nbsp;widget)</span></div>
-<dl class="notes">
-<dt>Overrides:</dt>
-<dd><code>addRenderableOnly</code>&nbsp;in class&nbsp;<code>net.minecraft.client.gui.screens.Screen</code></dd>
-</dl>
-</div>
-:::
-
-
-</section>
-
 <section id="addWidget(T)">
 
 :::tabs
@@ -289,17 +269,17 @@ Creates a new screen, playing the narration message when opened.
 
 </section>
 
-<section id="isInitialized()">
+<section id="hasBeenInitialized()">
 
 :::tabs
-== isInitialized
+== hasBeenInitialized
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">isInitialized</span>()</div>
-<div class="block"><span class="description-from-type-label">Description copied from interface:&nbsp;<code><a href="IChiselsAndBitsScreen.html#isInitialized()">IChiselsAndBitsScreen</a></code></span></div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">hasBeenInitialized</span>()</div>
+<div class="block"><span class="description-from-type-label">Description copied from interface:&nbsp;<code><a href="IChiselsAndBitsScreen.html#hasBeenInitialized()">IChiselsAndBitsScreen</a></code></span></div>
 Indicates if the screen has been initialized or not.
 <dl class="notes">
 <dt>Specified by:</dt>
-<dd><code><a href="IChiselsAndBitsScreen.html#isInitialized()">isInitialized</a></code>&nbsp;in interface&nbsp;<code><a href="IChiselsAndBitsScreen.html" title="interface in mod.chiselsandbits.api.client.screen">IChiselsAndBitsScreen</a></code></dd>
+<dd><code><a href="IChiselsAndBitsScreen.html#hasBeenInitialized()">hasBeenInitialized</a></code>&nbsp;in interface&nbsp;<code><a href="IChiselsAndBitsScreen.html" title="interface in mod.chiselsandbits.api.client.screen">IChiselsAndBitsScreen</a></code></dd>
 <dt>Returns:</dt>
 <dd><code>true</code> if the screen has been initialized, <code>false</code> otherwise.</dd>
 </dl>
@@ -326,15 +306,12 @@ Returns the widgets which are included in the screen.
 
 </section>
 
-<section id="extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor,int,int,float)">
+<section id="extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor)">
 
 :::tabs
 == extractRenderState
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">extractRenderState</span><wbr><span class="parameters">(net.minecraft.client.gui.GuiGraphicsExtractor&nbsp;guiGraphics,
- int&nbsp;mouseX,
- int&nbsp;mouseY,
- float&nbsp;partialTickTime)</span></div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">extractRenderState</span><wbr><span class="parameters">(net.minecraft.client.gui.GuiGraphicsExtractor&nbsp;guiGraphics)</span></div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code>extractRenderState</code>&nbsp;in interface&nbsp;<code>net.minecraft.client.gui.components.Renderable</code></dd>

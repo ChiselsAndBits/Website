@@ -23,8 +23,8 @@ Multistate items, item-stack views, factories, and statistics.
   <tbody>
   <tr><td><a href="IMultiStateItem" title="IMultiStateItem">IMultiStateItem</a></td><td>An item whose itemstacks contain multistate information.</td></tr>
   <tr><td><a href="IStatistics" title="IStatistics">IStatistics</a></td><td>The statistics of a multi state itemstack.</td></tr>
-  <tr><td><a href="IMultiStateItemStack" title="IMultiStateItemStack">IMultiStateItemStack</a></td><td>The itemstack sensitive version of the multistate item.</td></tr>
   <tr><td><a href="IMultiStateItemFactory" title="IMultiStateItemFactory">IMultiStateItemFactory</a></td><td>Can create multistate items from a given source.</td></tr>
+  <tr><td><a href="IMultiStateItemStack" title="IMultiStateItemStack">IMultiStateItemStack</a></td><td>The itemstack sensitive version of the multistate item.</td></tr>
   </tbody>
 </table>
 == Interfaces
@@ -35,8 +35,8 @@ Multistate items, item-stack views, factories, and statistics.
   <tbody>
   <tr><td><a href="IMultiStateItem" title="IMultiStateItem">IMultiStateItem</a></td><td>An item whose itemstacks contain multistate information.</td></tr>
   <tr><td><a href="IStatistics" title="IStatistics">IStatistics</a></td><td>The statistics of a multi state itemstack.</td></tr>
-  <tr><td><a href="IMultiStateItemStack" title="IMultiStateItemStack">IMultiStateItemStack</a></td><td>The itemstack sensitive version of the multistate item.</td></tr>
   <tr><td><a href="IMultiStateItemFactory" title="IMultiStateItemFactory">IMultiStateItemFactory</a></td><td>Can create multistate items from a given source.</td></tr>
+  <tr><td><a href="IMultiStateItemStack" title="IMultiStateItemStack">IMultiStateItemStack</a></td><td>The itemstack sensitive version of the multistate item.</td></tr>
   </tbody>
 </table>
 == Classes

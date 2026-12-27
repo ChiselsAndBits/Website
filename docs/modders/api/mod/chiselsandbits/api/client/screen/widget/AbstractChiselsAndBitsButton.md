@@ -31,7 +31,7 @@ Is used to be able to retroactively initialize a button when it's containing scr
 ::::::: info Nested Class Summary  
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Nested classes/interfaces inherited from class&nbsp;net.minecraft.client.gui.components.Button
-net.minecraft.client.gui.components.Button.Builder, net.minecraft.client.gui.components.Button.CreateNarration, net.minecraft.client.gui.components.Button.OnPress, net.minecraft.client.gui.components.Button.Plain
+net.minecraft.client.gui.components.Button.Builder&lt;B&gt;, net.minecraft.client.gui.components.Button.CreateNarration, net.minecraft.client.gui.components.Button.OnPress, net.minecraft.client.gui.components.Button.Plain
 :::::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Nested classes/interfaces inherited from class&nbsp;net.minecraft.client.gui.components.AbstractWidget
@@ -123,7 +123,7 @@ defaultInactiveMessage, getMessage, setMessage
 :::::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from class&nbsp;net.minecraft.client.gui.components.AbstractWidget
-defaultButtonNarrationText, extractRenderState, extractScrollingStringOverContents, extractTooltipForNextRenderPass, getAlpha, getBottom, getHeight, getRectangle, getRight, getTabOrderGroup, getWidth, getX, getY, handleCursor, isActive, isFocused, isHovered, isHoveredOrFocused, isMouseOver, isValidClickButton, mouseClicked, mouseDragged, mouseReleased, narrationPriority, nextFocusPath, onDrag, onRelease, playButtonClickSound, playDownSound, setAlpha, setFocused, setHeight, setRectangle, setSize, setTabOrderGroup, setTooltip, setTooltipDelay, setWidth, setX, setY, updateNarration, visitWidgets, wrapDefaultNarrationMessage
+areCoordinatesInRectangle, defaultButtonNarrationText, extractRenderState, extractScrollingStringOverContents, extractTooltipForNextRenderPass, getAlpha, getBottom, getHeight, getRectangle, getRight, getTabOrderGroup, getWidth, getX, getY, handleCursor, isActive, isFocused, isHighlighted, isHovered, isMouseOver, isValidClickButton, isVisible, mouseClicked, mouseDragged, mouseReleased, narrationPriority, nextFocusPath, onDrag, onRelease, onStopHovering, playButtonClickSound, playDownSound, setAlpha, setFocused, setHeight, setRectangle, setSize, setTabOrderGroup, setTooltip, setTooltipDelay, setVisible, setWidth, setX, setY, updateNarration, updateTooltipNarration, visitWidgets, wrapDefaultNarrationMessage
 :::::
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: tip Methods inherited from class&nbsp;java.lang.<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>

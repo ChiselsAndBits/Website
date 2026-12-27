@@ -23,7 +23,7 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code>boolean</code></td><td><code><a href="#isInitialized()" class="member-name-link">isInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
+  <tr><td><code>boolean</code></td><td><code><a href="#hasBeenInitialized()" class="member-name-link">hasBeenInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
   </tbody>
 </table>
 == Instance Methods
@@ -32,7 +32,7 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code>boolean</code></td><td><code><a href="#isInitialized()" class="member-name-link">isInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
+  <tr><td><code>boolean</code></td><td><code><a href="#hasBeenInitialized()" class="member-name-link">hasBeenInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
   </tbody>
 </table>
 == Abstract Methods
@@ -41,7 +41,7 @@ Method Summary
     <tr><th>Modifier and Type</th><th>Method</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><code>boolean</code></td><td><code><a href="#isInitialized()" class="member-name-link">isInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
+  <tr><td><code>boolean</code></td><td><code><a href="#hasBeenInitialized()" class="member-name-link">hasBeenInitialized</a>()</code></td><td><div class="block">Indicates if the screen has been initialized or not.</div><br></td></tr>
   </tbody>
 </table>
 :::
@@ -61,12 +61,12 @@ Method Summary
 
 <!-- JavaMarkContainer Depth: 1 -->
 ::::: info Method Details  
-<section id="isInitialized()">
+<section id="hasBeenInitialized()">
 
 :::tabs
-== isInitialized
+== hasBeenInitialized
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type">boolean</span>&nbsp;<span class="element-name">isInitialized</span>()</div>
+<div class="member-signature"><span class="return-type">boolean</span>&nbsp;<span class="element-name">hasBeenInitialized</span>()</div>
 Indicates if the screen has been initialized or not.
 <dl class="notes">
 <dt>Returns:</dt>

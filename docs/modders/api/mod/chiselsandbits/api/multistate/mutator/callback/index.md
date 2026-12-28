@@ -21,8 +21,8 @@ Callbacks for setting and clearing individual bit states.
     <tr><th>Class</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><a href="StateClearer" title="StateClearer">StateClearer</a></td><td>Defines state clearer.</td></tr>
   <tr><td><a href="StateSetter" title="StateSetter">StateSetter</a></td><td>Functional callback interface for setting the state of a bit.</td></tr>
+  <tr><td><a href="StateClearer" title="StateClearer">StateClearer</a></td><td>Defines state clearer.</td></tr>
   </tbody>
 </table>
 == Interfaces
@@ -31,8 +31,8 @@ Callbacks for setting and clearing individual bit states.
     <tr><th>Class</th><th>Description</th></tr>
   </thead>
   <tbody>
-  <tr><td><a href="StateClearer" title="StateClearer">StateClearer</a></td><td>Defines state clearer.</td></tr>
   <tr><td><a href="StateSetter" title="StateSetter">StateSetter</a></td><td>Functional callback interface for setting the state of a bit.</td></tr>
+  <tr><td><a href="StateClearer" title="StateClearer">StateClearer</a></td><td>Defines state clearer.</td></tr>
   </tbody>
 </table>
 == Classes
